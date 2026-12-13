@@ -3,7 +3,7 @@ Research notebook by Adjimon Kouatonou, Mercy University.
 - ROUGE-1 F1 0.5909 and ROUGE-2 F1 0.1395 on a reference and candidate summary pair, implemented from scratch.
 - Linear SVM on TF-IDF features over 5,572 SMS messages: 98.39% test accuracy, spam F1 0.9362, only 18 errors in 1,115 test messages.
 Full paper on LinkedIn: https://www.linkedin.com/pulse/measuring-what-matters-rouge-summarization-evaluation-kouatonou--rj0ye/
-🇺🇸 Permanent record (DOI): https://doi.org/10.5281/zenodo.25059133 🇺🇸
+🇺🇸 Permanent record (DOI): https://doi.org/10.5281/zenodo.25167449 🇺🇸
 
 ## Research Paper No. 03 Record
 
@@ -17,4 +17,4 @@ Medium: https://medium.com/@adjimonkouatonou/measuring-what-matters-rouge-for-su
 
 ResearchGate: https://www.researchgate.net/publication/419061214_Measuring_What_Matters_ROUGE_for_Summarization_Evaluation_and_a_Support_Vector_Machine_for_Spam_Classification
 
-Zenodo: https://zenodo.org/records/25059133
+Zenodo: https://zenodo.org/records/25167449
