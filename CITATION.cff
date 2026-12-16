@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Measuring What Matters: ROUGE for Summarization Evaluation and a Support Vector Machine for Spam Classification"
+type: software
+abstract: "Research Paper No. 03. ROUGE-1 precision 0.8125, recall 0.4643, F1 0.5909 (26/56); ROUGE-2 F1 0.1395 (6/55). TF-IDF (7,403 features) linear SVM on 5,572 SMS messages, 1,115 held-out test messages: accuracy 98.39%, spam precision 0.9925, spam recall 0.8859, spam F1 0.9362, confusion 965 TN, 1 FP, 17 FN, 132 TP."
+authors:
+  - family-names: Kouatonou
+    given-names: Adjimon
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+    affiliation: "Mercy University"
+doi: 10.5281/zenodo.25167449
+url: "https://doi.org/10.5281/zenodo.25167449"
+repository-code: "https://github.com/kadjimonn-cell/rouge-svm-nlp"
+date-released: 2026-12-09
+license: MIT
+keywords:
+  - ROUGE
+  - summarization evaluation
+  - support vector machine
+  - spam classification
+  - TF-IDF
+  - natural language processing
+preferred-citation:
+  type: generic
+  title: "Measuring What Matters: ROUGE for Summarization Evaluation and a Support Vector Machine for Spam Classification"
+  authors:
+    - family-names: Kouatonou
+      given-names: Adjimon
+      orcid: "https://orcid.org/0009-0005-5500-4919"
+  doi: 10.5281/zenodo.25167449
+  url: "https://doi.org/10.5281/zenodo.25167449"
+  year: 2026
+  month: 12
+  notes: "Research Paper No. 03, 5 pages. Concept DOI: 10.5281/zenodo.25059132. Paper license: CC BY 4.0. Hub: https://kadjimonn-cell.github.io/"
