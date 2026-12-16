@@ -18,3 +18,14 @@ Medium: https://medium.com/@adjimonkouatonou/measuring-what-matters-rouge-for-su
 ResearchGate: https://www.researchgate.net/publication/419061214_Measuring_What_Matters_ROUGE_for_Summarization_Evaluation_and_a_Support_Vector_Machine_for_Spam_Classification
 
 Zenodo: https://zenodo.org/records/25167449
+Full numbers: ROUGE-1 26/56; ROUGE-2 6/55. TF-IDF 7,403 features. Spam recall 0.8859. Confusion matrix: 965 TN, 1 FP, 17 FN, 132 TP. Paper: 5 pages, December 9, 2026 (Zenodo v2 December 13, 2026). Concept DOI: https://doi.org/10.5281/zenodo.25059132
+
+Hub: https://kadjimonn-cell.github.io/
+
+Academia.edu: https://www.academia.edu/183971477/Measuring_What_Matters_ROUGE_for_Summarization_Evaluation_and_a_Support_Vector_Machine_for_Spam_Classification
+
+Google Scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=yf0qPNsAAAAJ&citation_for_view=yf0qPNsAAAAJ:2osOgNQ5qMEC
+
+LinkedIn newsletter: https://www.linkedin.com/newsletters/cybersecurity-and-ai-research-7536598596469784576/
+
+License: code MIT (see LICENSE); paper CC BY 4.0 on Zenodo. Citation: see CITATION.cff.
