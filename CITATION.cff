@@ -8,8 +8,8 @@ authors:
     given-names: Adjimon
     orcid: "https://orcid.org/0009-0005-5500-4919"
     affiliation: "Mercy University"
-doi: 10.5281/zenodo.25167449
-url: "https://doi.org/10.5281/zenodo.25167449"
+doi: 10.5281/zenodo.25428144
+url: "https://doi.org/10.5281/zenodo.25428144"
 repository-code: "https://github.com/kadjimonn-cell/rouge-svm-nlp"
 date-released: 2026-12-09
 license: MIT
@@ -27,8 +27,8 @@ preferred-citation:
     - family-names: Kouatonou
       given-names: Adjimon
       orcid: "https://orcid.org/0009-0005-5500-4919"
-  doi: 10.5281/zenodo.25167449
-  url: "https://doi.org/10.5281/zenodo.25167449"
+  doi: 10.5281/zenodo.25428144
+  url: "https://doi.org/10.5281/zenodo.25428144"
   year: 2026
   month: 12
   notes: "Research Paper No. 03, 5 pages. Concept DOI: 10.5281/zenodo.25059132. Paper license: CC BY 4.0. Hub: https://kadjimonn-cell.github.io/"
